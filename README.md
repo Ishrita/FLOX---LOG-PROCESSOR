@@ -154,6 +154,3 @@ volumes:
       name: flox-config
 ```
 
-## 📜 License
-
-[![MIT](https://img.shields.io/badge/license-MIT-blue)](https://github.com/kpiljoong/flox/blob/master/LICENSE)
